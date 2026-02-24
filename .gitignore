@@ -1,13 +1,26 @@
-# Django
+# Python
+venv/
 __pycache__/
 *.pyc
-db.sqlite3
+*.pyo
+*.pyd
+.Python
+*.db
+*.sqlite3
 .env
-venv/
 
-# Angular
-node_modules/
-dist/
+# Django
+backend/staticfiles/
+backend/media/
 
-# OS
-.DS_Storegit add .
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
